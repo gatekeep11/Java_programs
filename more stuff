@@ -1,0 +1,32 @@
+//21
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter Roll No: ");
+        int roll = sc.nextInt();
+        sc.nextLine();
+        System.out.print("Enter Name: ");
+        String name = sc.nextLine();
+        System.out.println(roll);
+        System.out.println(name);
+    }
+}
+
+//22
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        for (int i = 1; i <= 5; i++) {
+            System.out.print("Enter mark " + i + ": ");
+            int mark = sc.nextInt();
+            System.out.println(mark);
+        }
+    }
+}
+
+//23
+
