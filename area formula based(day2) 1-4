@@ -1,0 +1,38 @@
+//1
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int length =sc.nextInt();
+        int breadth =sc.nextInt();
+        System.out.printf("area= %d\n", length*breadth);
+    }
+}
+//2
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int length =sc.nextInt();
+        System.out.printf("area= %d\n", length*length);
+    }
+}
+//3
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int length =sc.nextInt();
+        int breadth =sc.nextInt();
+        System.out.printf("area= %f\n", 0.5*length*breadth);
+    }
+}
+//4
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int radius =sc.nextInt();
+        System.out.printf("area= %f\n", 3.14*radius*radius);
+    }
+}
