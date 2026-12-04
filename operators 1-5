@@ -1,0 +1,15 @@
+//1-5
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        System.out.printf("sum= %d\n", a+b);
+        System.out.printf("difference= %d\n", a-b);
+        System.out.printf("product= %d\n", a*b);
+        System.out.printf("quotient=%d\n", a/b);
+        System.out.printf("remainder=%d\n", a%b);
+        
+    }
+}
