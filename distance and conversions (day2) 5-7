@@ -1,0 +1,39 @@
+//5
+import java.util.Scanner;
+import java.lang.Math;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int x1=sc.nextInt();
+        int y1 =sc.nextInt();
+        int x2 =sc.nextInt();
+        int y2 =sc.nextInt();
+        int d1=((x2-x1)*(x2-x1))+((y2-y1)*(y2-y1));
+        double distance = Math.sqrt(d1);
+        System.out.printf("distance= %f\n", distance);
+    }
+}
+//6
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double f=sc.nextDouble();
+        double celsius=(f-32)*5/9;
+        System.out.printf("celsius= %f\n", celsius);
+        
+    }
+}
+
+//7
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double c=sc.nextDouble();
+        double f=(c*9/5)+32;
+        System.out.printf("farenheit= %f\n", f);
+        
+    }
+}
+
