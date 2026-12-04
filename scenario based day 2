@@ -1,0 +1,149 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p=sc.nextInt();
+        int dis=sc.nextInt();
+        double d= p-(dis/100.0)*p;
+        System.out.printf("price after discount= %f\n", d);
+        
+        
+    }
+}
+//2
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p=sc.nextInt();
+        System.out.printf("seconds = %d\n", p*60);
+        
+        
+    }
+}
+//3
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double p=sc.nextDouble();
+        System.out.printf("split = %f\n", p/3);
+        
+        
+    }
+}
+//4
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double speed=sc.nextDouble();
+        double time=sc.nextDouble();
+        System.out.printf("distance = %f\n", speed*time);
+        
+        
+    }
+}
+
+//5
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double distance=sc.nextDouble();
+        System.out.printf("distance = %f\n", distance*1000.0);
+        
+        
+    }
+}
+//6
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int b=sc.nextInt();
+        System.out.printf("bits = %d\n", b*8);
+        
+        
+    }
+}
+
+//7
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int b=sc.nextInt();
+        int n=sc.nextInt();
+        System.out.printf("split = %d\n", b/n);
+        
+        
+    }
+}
+
+//8
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int cakes_per_tray=sc.nextInt();
+        int trays_per_table=sc.nextInt();
+        System.out.printf("total cakes = %d\n", cakes_per_tray*trays_per_table);
+        
+        
+    }
+}
+//9
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int p=sc.nextInt();
+        int r=sc.nextInt();
+         int t=sc.nextInt();
+        System.out.printf("simple interest = %d\n", (p*r*t)/100);
+        
+        
+    }
+}
+
+//10
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int dw=sc.nextInt();
+        int dow=sc.nextInt();
+        System.out.printf("salary = %d\n", dw*dow);
+        
+        
+    }
+}
+
+//11
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int cp=sc.nextInt();
+        int p=sc.nextInt();
+        System.out.printf("selling price = %d\n", cp-p);
+        
+        
+    }
+}
+
+//12
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int sp=sc.nextInt();
+        int l=sc.nextInt();
+        System.out.printf("cost price = %d\n", sp+l);
+        
+        
+    }
+}
+
+//13
