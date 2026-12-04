@@ -1,0 +1,58 @@
+//12
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        double sa=6*a*a;
+        double v= a*a*a;
+        System.out.printf("surface area= %f\n", sa);
+        System.out.printf("volume = %f\n", v);
+        
+    }
+}
+
+//13
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        double sa=(2*a*b)+(2*b*c)+(2*a*c);
+        double v= a*b*c;
+        System.out.printf("surface area= %f\n", sa);
+        System.out.printf("volume = %f\n", v);
+        
+    }
+}
+//15
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r=sc.nextInt();
+        int h=sc.nextInt();
+        double sa=(2*3.14*r*r)+(2*3.14*r*h);
+        double v= 3.14*r*r*h;
+        System.out.printf("surface area= %f\n", sa);
+        System.out.printf("volume = %f\n", v);
+        
+    }
+}
+//14
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int r=sc.nextInt();
+        double sa=4*3.14*r*r;
+        double v= 4/3*3.14*r*r*r;
+        System.out.printf("surface area= %f\n", sa);
+        System.out.printf("volume = %f\n", v);
+        
+    }
+}
+
+
