@@ -1,0 +1,72 @@
+//8
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int x= a%10;
+        System.out.print(x);
+    }
+}
+//9
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int x= a/10;
+        System.out.print(x);
+    }
+}
+
+
+//10
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int x= a/100;
+        int y=a%10;
+        int b= x+y;
+        System.out.print(b);
+    }
+}
+//11
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int x= (a/10)%10;
+        System.out.print(x);
+    }
+}
+
+//12
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println((n<0)?(-1*n):n);
+    }
+}
+//13
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(n*n);
+    }
+}
+//14
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(n*n*n);
+    }
+}
