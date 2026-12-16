@@ -1,0 +1,127 @@
+import java.util.Scanner;
+class Main {
+    static void count(String s) {
+        int v = 0, c = 0;
+
+        for (int i = 0; i < s.length(); i++) {
+            char ch = Character.toLowerCase(s.charAt(i));
+
+            if (ch >= 'a' && ch <= 'z') {
+                if ("aeiou".indexOf(ch) != -1)
+                    v++;
+                else
+                    c++;
+            }
+        }
+
+        System.out.printf(v+"\n");
+        System.out.printf(c);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+
+        count(s);
+    }
+}
+
+
+
+
+
+
+import java.util.Scanner;
+class Main {
+    static void count() {
+        int v = 0, c = 0;
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for (int i = 0; i < s.length(); i++) {
+            char ch = Character.toLowerCase(s.charAt(i));
+
+            if (ch >= 'a' && ch <= 'z') {
+                if ("aeiou".indexOf(ch) != -1)
+                    v++;
+                else
+                    c++;
+            }
+        }
+        System.out.print(v+"\n");
+        System.out.print(c);
+    }
+    public static void main(String[] args) {
+        count();
+    }
+}
+
+
+
+
+import java.util.Scanner;
+
+class Main {
+    static int[] count() {
+        int v = 0, c = 0;
+
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+
+        for (int i = 0; i < s.length(); i++) {
+            char ch = Character.toLowerCase(s.charAt(i));
+
+            if (ch >= 'a' && ch <= 'z') {
+                if ("aeiou".indexOf(ch) != -1)
+                    v++;
+                else
+                    c++;
+            }
+        }
+
+        int[] arr = {v, c};
+        return arr;
+    }
+
+    public static void main(String[] args) {
+        int[] result = count();
+
+        System.out.println("Vowels: " + result[0]);
+        System.out.println("Consonants: " + result[1]);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+import java.util.Scanner;
+class Main {
+    static int[] count(String s) {
+        int v = 0, c = 0;
+        for (int i = 0; i < s.length(); i++) {
+            char ch = Character.toLowerCase(s.charAt(i));
+
+            if (ch >= 'a' && ch <= 'z') {
+                if ("aeiou".indexOf(ch) != -1)
+                    v++;
+                else
+                    c++;
+            }
+        }
+
+        int[] arr = {v, c};
+        return arr;
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int[] result = count(s);
+        System.out.println("Vowels: " + result[0]);
+        System.out.println("Consonants: " + result[1]);
+    }
+}
